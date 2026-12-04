@@ -1,0 +1,17 @@
+name: OREOCoin
+version: 1.0.0
+main: com.oriacraft.oreocoin.OreoCoin
+api-version: '26.2'
+description: Craftable Part of the Coin and OREO Coin for Paper
+author: ORIA Craft
+
+commands:
+  coins:
+    description: Manage OREO coins
+    usage: /coins give|take <player> <part|oreo> <amount>
+    permission: oreocoin.admin
+
+permissions:
+  oreocoin.admin:
+    description: Allows giving and taking OREO coins
+    default: op
